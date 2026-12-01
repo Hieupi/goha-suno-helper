@@ -1,5 +1,7 @@
 # CLAUDE.md — GOHA Suno Helper
 
+> **TRẠNG THÁI: BẢO TRÌ TĨNH CÔNG CỤ MÃ NGUỒN MỞ (`01/12/2026`)** — Hủy kế hoạch làm kênh *"Japanese Historical BGM"* (nhạc AI Suno đã bão hòa, không kiếm được tiền và bị quét/ép ngưỡng cao). Chỉ giữ bộ công cụ mã nguồn mở MIT ở trạng thái bảo trì tĩnh.
+
 Chrome extension (MV3) + local Python bridge (MCP server) that lets an AI assistant work Suno for the user:
 WAV download via Studio export, 32-bit float export, stem split, and Create. Free for the community (MIT),
 published at **github.com/Hieupi/goha-suno-helper** (GitHub login is `Hieupi`, lower-case p — never "HieuPi").
